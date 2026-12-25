@@ -1,0 +1,7 @@
+id = "zed-rhai-lsp"
+name = "Rhai LSP"
+version = "0.0.1"
+schema_version = 1
+authors = ["Bor Grofelnik <luxvoo.me@gmail.com>"]
+description = "Adds LSP support for Rhai"
+repository = "https://github.com/Luxvao/zed-rhai-lsp"
